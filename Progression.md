@@ -1,4 +1,3 @@
-# Progression
 ## First Steps:
 I am in this new world and it looks exactly as I had imagined it. Something is different, though. The air has a certain electricity to it; the atmosphere is full of a certain magic. It seems to wax and wane as I wander, as if the magic only exists in specific areas.
 
